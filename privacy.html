@@ -50,10 +50,10 @@ number), reality-check entries, and posts/comments in the community.</li>
 </ul>
 <h3>2.2 Information collected automatically</h3>
 <ul>
-<li><strong>Device &amp; technical data.</strong> Device type, operating system version, app
-version, language, time zone, and crash diagnostics.</li>
-<li><strong>Usage data.</strong> Screens viewed, features used, and timestamps — used to
-improve the app. We do not use this data to build advertising profiles.</li>
+<li><strong>Usage data.</strong> Which screen was opened and when. Each row carries no
+user id, only the screen name and two coarse buckets (a spending band and how long
+you have been going), so usage is read as totals and never traced back to a person.
+We do not use this data to build advertising profiles.</li>
 <li><strong>Push token.</strong> If you enable notifications, we store the device push token
 so we can deliver streak milestones and reminders.</li>
 </ul>
@@ -78,7 +78,7 @@ show your data back to you).</li>
 notifications you opt into.</li>
 <li>Power the AI coach feature (&quot;Kai&quot;), which generates responses based on your
 message and a limited summary of your recovery context.</li>
-<li>Improve the app — diagnose crashes, fix bugs, prioritize features.</li>
+<li>Improve the app — see which screens get used, fix bugs, prioritize features.</li>
 <li>Communicate with you about service updates, security, and support.</li>
 <li>Comply with legal obligations and enforce our Terms.</li>
 </ul>
@@ -95,14 +95,15 @@ data on our behalf under written confidentiality and security obligations:<ul>
 <li><strong>Anthropic</strong> — generating AI coach responses (the message you
 send and a brief recovery context are transmitted; chat history is not
 used to train their public models per our enterprise terms).</li>
-<li><strong>Twilio</strong> — accountability-partner SMS, when you enable that feature.</li>
 <li><strong>Expo / EAS</strong> — push-notification delivery.</li>
-<li><strong>Crash analytics</strong> — anonymous crash reports.</li>
 </ul>
 </li>
 <li><strong>Accountability partners you choose.</strong> If you add an accountability
-partner, that person receives the messages you elect to send them
-(relapse alerts, milestone updates). We do not share anything else.</li>
+partner by phone number, your own Messages app opens with the text ready and you
+send it yourself. The message leaves your phone, not our servers, and we never
+transmit anything to that number. If your partner also uses Bettr, the message is
+sent in the app instead. We store the name and number you enter so the feature
+works, and nothing else about them.</li>
 <li><strong>Legal &amp; safety.</strong> We may disclose information if required by law,
 subpoena, or to protect the safety of you or others.</li>
 <li><strong>Business transfers.</strong> If Bettr is acquired or merges with another
